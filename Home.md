@@ -1,4 +1,4 @@
-**## Web Development (CS 5610) Summer course **
+# Web Development (CS 5610) Summer course 
 
 I am Nikhila Raya,pursuing my Masters in Computer Science at Northeastern University,Boston.I have 1 year work experience at IGATE Global Solutions,India. I have also worked as an intern at CISCO and Virtusa.
 
