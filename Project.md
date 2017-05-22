@@ -16,9 +16,13 @@ Categories of movies or tv shoes
 ### Human users for the domain and the relation with other users
 The admin - The admin can add or update or delete or view all the user details and all the movies.
 Anonymous users - Can only view the list of movies or tv shows but cannot view the ratings or reviews of a particular show or movie
+
 Registered user - Can add comments, rate,keep track of movies or tv shows.
+
 Actors, crew, and industry executives can post their own resume and upload photos of themselves.They have access to rank order of each industry personality, as well as agent contact information for any actor, producer, director
-Relation of the users with domain objects
+
+## Relation of the users with domain objects
 A registered user can comment,view comments of a particular movie or rate a movie/tv show.The user can also search for movies.
 Anonymous users can only search for movies or view the top ten movies and tv shows.
+
 Profiles of other actors can be viewed,rated and the actors can search for other actors or crew or industry executives based on different categorieshe site enables registered users to submit new material and edits to existing 
