@@ -23,6 +23,7 @@ Actors, crew, and industry executives can post their own resume and upload photo
 
 ## Relation of the users with domain objects
 A registered user can comment,view comments of a particular movie or rate a movie/tv show.The user can also search for movies.
+
 Anonymous users can only search for movies or view the top ten movies and tv shows.
 
 Profiles of other actors can be viewed,rated and the actors can search for other actors or crew or industry executives based on different categorieshe site enables registered users to submit new material and edits to existing 
