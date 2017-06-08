@@ -1,0 +1,1 @@
+The project [home page](https://webd-summer-2017.herokuapp.com/project/index.html#/home) has a search bar where we can search for movies. The home page also displays the popular movies on page load. On selecting a movie the details of the movie are displayed.
