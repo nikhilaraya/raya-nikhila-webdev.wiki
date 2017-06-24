@@ -1,4 +1,4 @@
-![](https://www.lucidchart.com/publicSegments/view/6cab6976-f883-4309-ba9f-9c6a219a7c97/image.png)
+![](https://www.lucidchart.com/publicSegments/view/8a45ae4a-f4ab-40c3-8321-10de04237438/image.png)
 
 Movies can be watched by many users. <br/>
 One user can have many subscribers. <br/>
